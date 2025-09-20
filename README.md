@@ -12,6 +12,13 @@
 - 无侵入式的日志、监控、链路追踪
 - 完整的文档
 
+## 核心版本
+
+- Java: 21
+- Spring Boot: 3.5.5
+- Spring Cloud: 2023.0.6
+- Spring Cloud Alibaba: 2023.0.3.3
+
 ## 目录结构
 
 ```text
@@ -40,9 +47,13 @@ whale-boot/
 
 ```
 
+## boot版本管理
+
+基于`flatten-maven-plugin`由`revision`统一控制`whale-boot`版本号。
+
 ## TODO
 
-- [ ] 通过CI/CD实现自动化发布
+- [ ] 通过CI/CD实现自动化版本构建、测试、版本升级、发布
 - [ ] 集成swagger
 - [ ] 集成nacos
 - [ ] 集成druid
