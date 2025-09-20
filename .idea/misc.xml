@@ -8,7 +8,14 @@
         <option value="$PROJECT_DIR$/parent-pom/pom.xml" />
         <option value="$PROJECT_DIR$/whale-parent/pom.xml" />
         <option value="$PROJECT_DIR$/whale-dependencies/pom.xml" />
+        <option value="$PROJECT_DIR$/example/pom.xml" />
+        <option value="$PROJECT_DIR$/whale-example/pom.xml" />
       </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/whale-parent/whale-example/pom.xml" />
+      </set>
     </option>
   </component>
   <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="21" project-jdk-type="JavaSDK">
