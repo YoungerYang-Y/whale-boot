@@ -1,0 +1,12 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: whale-example
+  config:
+    import: optional:nacos:${spring.application.name}.yml
+  cloud:
+    nacos:
+      discovery:
+        # 禁用注册（本地开发时暂时不注册服务）
+        register-enabled: false

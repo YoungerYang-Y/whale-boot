@@ -30,6 +30,10 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>com.younger</groupId>
+            <artifactId>whale-boot-starter-nacos</artifactId>
+        </dependency>
     </dependencies>
 
     <build>
