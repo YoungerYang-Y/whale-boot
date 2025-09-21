@@ -14,6 +14,7 @@
     </option>
     <option name="ignoredFiles">
       <set>
+        <option value="$PROJECT_DIR$/whale-parent/whale-common/pom.xml" />
         <option value="$PROJECT_DIR$/whale-parent/whale-example/pom.xml" />
       </set>
     </option>

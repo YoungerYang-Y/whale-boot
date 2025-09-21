@@ -8,7 +8,6 @@
     <packaging>pom</packaging>
 
     <name>whale-boot</name>
-    <description>统一的构建入口</description>
 
     <properties>
         <!-- 统一版本号 -->
@@ -25,6 +24,10 @@
         <module>whale-dependencies</module>
         <!-- 示例项目 -->
         <module>whale-example</module>
+        <!-- 通用工具类 -->
+        <module>whale-common</module>
+        <!-- 启动器 -->
+        <module>whale-starters</module>
     </modules>
 
     <build>

@@ -1,6 +1,6 @@
 # whale-boot
 
-| mono-repo底座项目
+> mono-repo底座项目，统一的构建入口
 
 ## 目标与原则
 
