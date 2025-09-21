@@ -16,7 +16,7 @@
     <name>whale-dependencies</name>
 
     <properties>
-        <spring.boot.version>3.5.5</spring.boot.version>
+        <spring.boot.version>3.3.13</spring.boot.version>
         <spring.cloud.version>2023.0.6</spring.cloud.version>
         <spring.cloud.alibaba.version>2023.0.3.3</spring.cloud.alibaba.version>
     </properties>
@@ -43,6 +43,12 @@
                 <version>${spring.cloud.alibaba.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>com.younger</groupId>
+                <artifactId>whale-boot-starter-nacos</artifactId>
+                <version>${revision}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
