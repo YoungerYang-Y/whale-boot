@@ -34,6 +34,14 @@
             <groupId>com.younger</groupId>
             <artifactId>whale-boot-starter-nacos</artifactId>
         </dependency>
+        <dependency>
+            <groupId>com.younger</groupId>
+            <artifactId>whale-boot-starter-auto-curd</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+        </dependency>
     </dependencies>
 
     <build>

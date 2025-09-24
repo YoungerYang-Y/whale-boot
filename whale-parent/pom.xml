@@ -57,6 +57,11 @@
                                 <artifactId>lombok</artifactId>
                                 <version>${lombok.version}</version>
                             </path>
+                            <path>
+                                <groupId>com.younger</groupId>
+                                <artifactId>whale-boot-starter-auto-curd</artifactId>
+                                <version>${revision}</version>
+                            </path>
                         </annotationProcessorPaths>
                     </configuration>
                 </plugin>

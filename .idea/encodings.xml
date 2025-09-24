@@ -13,6 +13,8 @@
     <file url="file://$PROJECT_DIR$/whale-parent/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/whale-starters/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/whale-starters/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/whale-starters/whale-boot-starter-auto-curd/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/whale-starters/whale-boot-starter-auto-curd/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/whale-starters/whale-boot-starter-nacos/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/whale-starters/whale-boot-starter-nacos/src/main/resources" charset="UTF-8" />
   </component>

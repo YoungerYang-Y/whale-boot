@@ -10,3 +10,9 @@ spring:
       discovery:
         # 禁用注册（本地开发时暂时不注册服务）
         register-enabled: false
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://8.134.198.8:3306/demo?characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    username: demo
+    password: G28S6KyeeGw6HyPA
+
