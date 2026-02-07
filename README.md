@@ -1,3 +1,5 @@
+> ⚠️停止维护，新的最佳实践 ➡️ [mimir-boot](https://github.com/Yggdrasil-Labs/mimir-boot)
+
 # whale-boot
 
 > mono-repo底座项目，统一的构建入口
